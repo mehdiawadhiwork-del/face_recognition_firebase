@@ -5,3 +5,6 @@ __pycache__/
 .vscode/
 *.jpg
 *.png
+# Ignore sensitive keys
+firebase_key-exemple.json
+face_lbph/fire base/firebase_key.json
