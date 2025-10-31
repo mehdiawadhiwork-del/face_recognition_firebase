@@ -5,6 +5,9 @@ __pycache__/
 .vscode/
 *.jpg
 *.png
-# Ignore sensitive keys
-firebase_key-exemple.json
-face_lbph/fire base/firebase_key.json
+# Firebase service account (do NOT commit your private key)
+firebase_key.json
+fire base/firebase_key.json
+.secrets/
+.env.local
+firebase_key.*.json
